@@ -1,0 +1,3 @@
+S001|Nile Pharma Distribution|Yasmine Fouad|0100 234 8871|orders@nilepharma.com.eg|14 El-Salam Road, Nasr City, Cairo
+S002|Cairo Medical Supply|Karim Adel|0111 907 5520|sales@cairomed.com.eg|3 Giza Street, Dokki, Giza
+S003|Delta Wholesale Drugs|Mona Serag|0122 445 9013|hello@deltadrugs.com.eg|27 Corniche El-Nil, Mansoura

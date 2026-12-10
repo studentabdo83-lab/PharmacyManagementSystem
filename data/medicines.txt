@@ -1,0 +1,12 @@
+M001|PCM-500|Panadol 500mg Tablets|Analgesic|18.5|240|40|2028-02-13|S001
+M002|AUG-1G|Augmentin 1g Tablets|Antibiotic|96.0|36|20|2026-12-28|S002
+M003|CTR-10|Cetirizine 10mg Tablets|Antihistamine|24.0|8|15|2027-05-29|S001
+M004|OMP-20|Omeprazole 20mg Capsules|Gastrointestinal|41.75|96|25|2027-02-28|S003
+M005|VITC-500|Vitamin C 500mg Effervescent|Vitamin|62.5|130|30|2027-11-15|S003
+M006|CON-5|Concor 5mg Tablets|Cardiovascular|78.0|54|20|2027-01-20|S002
+M007|VENT-100|Ventolin Inhaler 100mcg|Respiratory|55.0|22|12|2027-03-30|S001
+M008|DERM-B|Bepanthen Cream 30g|Dermatology|88.0|44|15|2026-12-31|S002
+M009|GLC-850|Glucophage 850mg Tablets|Diabetes|52.0|0|20|2027-06-28|S003
+M010|EYE-T|Tears Naturale Eye Drops|Other|34.5|61|20|2027-09-26|S001
+M011|AMX-500|Amoxicillin 500mg Capsules|Antibiotic|46.0|12|18|2026-11-26|S002
+M012|IBP-400|Ibuprofen 400mg Tablets|Analgesic|29.0|150|35|2027-10-26|S003

@@ -1,0 +1,6 @@
+U001|Abdelrahman Zayan|admin|admin123|ADMIN|true
+U002|Nour Hassan|nour.pharm|pass123|PHARMACIST|true
+U003|Salma Ibrahim|salma.stock|pass123|INVENTORY|true
+U004|Omar Khaled|omar.pharm|pass123|PHARMACIST|true
+U005|Dina Farouk|dina.admin|pass123|ADMIN|true
+U006|Youssef Adel|youssef.pharm|pass123|PHARMACIST|false

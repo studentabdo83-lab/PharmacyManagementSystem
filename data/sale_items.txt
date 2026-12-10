@@ -1,0 +1,27 @@
+INV-0001|M001|Panadol 500mg Tablets|18.5|2
+INV-0001|M005|Vitamin C 500mg Effervescent|62.5|1
+INV-0002|M004|Omeprazole 20mg Capsules|41.75|1
+INV-0003|M002|Augmentin 1g Tablets|96.0|2
+INV-0003|M012|Ibuprofen 400mg Tablets|29.0|1
+INV-0004|M010|Tears Naturale Eye Drops|34.5|1
+INV-0005|M006|Concor 5mg Tablets|78.0|1
+INV-0005|M001|Panadol 500mg Tablets|18.5|3
+INV-0006|M007|Ventolin Inhaler 100mcg|55.0|1
+INV-0007|M008|Bepanthen Cream 30g|88.0|1
+INV-0007|M003|Cetirizine 10mg Tablets|24.0|2
+INV-0008|M005|Vitamin C 500mg Effervescent|62.5|2
+INV-0009|M001|Panadol 500mg Tablets|18.5|4
+INV-0009|M004|Omeprazole 20mg Capsules|41.75|1
+INV-0010|M002|Augmentin 1g Tablets|96.0|1
+INV-0011|M012|Ibuprofen 400mg Tablets|29.0|2
+INV-0011|M010|Tears Naturale Eye Drops|34.5|1
+INV-0012|M001|Panadol 500mg Tablets|18.5|2
+INV-0013|M005|Vitamin C 500mg Effervescent|62.5|1
+INV-0013|M003|Cetirizine 10mg Tablets|24.0|1
+INV-0014|M006|Concor 5mg Tablets|78.0|2
+INV-0015|M002|Augmentin 1g Tablets|96.0|1
+INV-0015|M001|Panadol 500mg Tablets|18.5|1
+INV-0015|M010|Tears Naturale Eye Drops|34.5|2
+INV-0016|M008|Bepanthen Cream 30g|88.0|1
+INV-0017|M004|Omeprazole 20mg Capsules|41.75|2
+INV-0017|M012|Ibuprofen 400mg Tablets|29.0|1

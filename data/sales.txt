@@ -1,0 +1,17 @@
+INV-0001|2026-12-05T10:12:21.045284174|nour.pharm|Mariam Said
+INV-0002|2026-12-05T15:40:21.053463527|omar.pharm|Walk-in customer
+INV-0003|2026-12-06T09:35:21.054424458|nour.pharm|Hassan Ali
+INV-0004|2026-12-06T17:02:21.055466238|nour.pharm|Walk-in customer
+INV-0005|2026-12-07T11:18:21.057349949|omar.pharm|Sara Mostafa
+INV-0006|2026-12-07T19:45:21.058807219|nour.pharm|Walk-in customer
+INV-0007|2026-12-08T10:05:21.061558421|nour.pharm|Ahmed Zaki
+INV-0008|2026-12-08T14:28:21.062513901|omar.pharm|Walk-in customer
+INV-0009|2026-12-09T11:50:21.063933221|nour.pharm|Nada Kamal
+INV-0010|2026-12-09T16:12:21.066190942|nour.pharm|Walk-in customer
+INV-0011|2026-12-09T18:33:21.067283323|omar.pharm|Kareem Samir
+INV-0012|2026-12-10T09:12:21.069621834|nour.pharm|Walk-in customer
+INV-0013|2026-12-10T10:41:21.071814824|nour.pharm|Laila Fathy
+INV-0014|2026-12-10T12:06:21.073574125|omar.pharm|Walk-in customer
+INV-0015|2026-12-10T14:23:21.075500116|nour.pharm|Mostafa Gamal
+INV-0016|2026-12-10T16:48:21.077061146|nour.pharm|Walk-in customer
+INV-0017|2026-12-10T18:09:21.078596157|omar.pharm|Yara Hany
