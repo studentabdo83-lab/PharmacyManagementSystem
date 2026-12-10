@@ -4,7 +4,6 @@ import java.awt.AlphaComposite;
 import java.awt.BasicStroke;
 import java.awt.BorderLayout;
 import java.awt.Color;
-import java.awt.Cursor;
 import java.awt.Dimension;
 import java.awt.FlowLayout;
 import java.awt.FontMetrics;
@@ -13,8 +12,6 @@ import java.awt.Graphics2D;
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
 import java.awt.GradientPaint;
-import java.awt.event.MouseAdapter;
-import java.awt.event.MouseEvent;
 import java.awt.image.BufferedImage;
 import javax.swing.Box;
 import javax.swing.BoxLayout;
@@ -68,7 +65,7 @@ public class LoginFrame extends JFrame {
         JPanel form = new JPanel();
         form.setOpaque(false);
         form.setLayout(new BoxLayout(form, BoxLayout.Y_AXIS));
-        form.setPreferredSize(new Dimension(360, 520));
+        form.setPreferredSize(new Dimension(360, 372));
 
         JLabel eyebrow = UiKit.eyebrow("Staff sign in");
         eyebrow.setAlignmentX(LEFT_ALIGNMENT);
@@ -109,10 +106,6 @@ public class LoginFrame extends JFrame {
         UiKit.Btn sign = signInButton();
         sign.setAlignmentX(LEFT_ALIGNMENT);
         form.add(sign);
-        form.add(Box.createRigidArea(new Dimension(0, 26)));
-        form.add(dashedRule());
-        form.add(Box.createRigidArea(new Dimension(0, 18)));
-        form.add(demoBlock());
 
         GridBagConstraints c = new GridBagConstraints();
         c.gridx = 0;
@@ -139,70 +132,6 @@ public class LoginFrame extends JFrame {
         UiKit.Tracked label = new UiKit.Tracked(text, Theme.bodyBold(9.4f), Theme.INK_FAINT, 1.5f);
         label.setAlignmentX(LEFT_ALIGNMENT);
         return label;
-    }
-
-    private JComponent dashedRule() {
-        JComponent rule = new JComponent() {
-            @Override
-            protected void paintComponent(Graphics g) {
-                Graphics2D g2 = (Graphics2D) g.create();
-                g2.setColor(Theme.LINE);
-                g2.setStroke(new BasicStroke(1f, BasicStroke.CAP_BUTT, BasicStroke.JOIN_MITER, 1f,
-                        new float[]{3f, 4f}, 0f));
-                g2.drawLine(0, 0, getWidth(), 0);
-                g2.dispose();
-            }
-        };
-        rule.setMaximumSize(new Dimension(360, 1));
-        rule.setPreferredSize(new Dimension(360, 1));
-        rule.setAlignmentX(LEFT_ALIGNMENT);
-        return rule;
-    }
-
-    private JComponent demoBlock() {
-        JPanel block = new JPanel();
-        block.setOpaque(false);
-        block.setLayout(new BoxLayout(block, BoxLayout.Y_AXIS));
-        block.setAlignmentX(LEFT_ALIGNMENT);
-        UiKit.Tracked caption = new UiKit.Tracked("Demo accounts  -  click to fill",
-                Theme.bodyBold(8.8f), Theme.INK_FAINT, 1.3f);
-        caption.setAlignmentX(LEFT_ALIGNMENT);
-        block.add(caption);
-        block.add(Box.createRigidArea(new Dimension(0, 8)));
-        block.add(demoRow("Administrator", "admin", "admin123"));
-        block.add(Box.createRigidArea(new Dimension(0, 4)));
-        block.add(demoRow("Pharmacist", "nour.pharm", "pass123"));
-        block.add(Box.createRigidArea(new Dimension(0, 4)));
-        block.add(demoRow("Inventory officer", "salma.stock", "pass123"));
-        return block;
-    }
-
-    private JComponent demoRow(String role, String user, String pass) {
-        JPanel row = new JPanel(new BorderLayout());
-        row.setOpaque(true);
-        row.setBackground(Theme.SURFACE_ALT);
-        row.setBorder(new EmptyBorder(7, 11, 7, 11));
-        row.setMaximumSize(new Dimension(360, 32));
-        row.setPreferredSize(new Dimension(360, 32));
-        JLabel left = new JLabel(role);
-        left.setFont(Theme.body(11.6f));
-        left.setForeground(Theme.INK_SOFT);
-        JLabel right = new JLabel(user + " / " + pass);
-        right.setFont(Theme.bodyMedium(11.6f));
-        right.setForeground(Theme.PINE);
-        row.add(left, BorderLayout.WEST);
-        row.add(right, BorderLayout.EAST);
-        row.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
-        row.addMouseListener(new MouseAdapter() {
-            @Override
-            public void mousePressed(MouseEvent e) {
-                username.setText(user);
-                password.setText(pass);
-                error.setText(" ");
-                password.requestFocusInWindow();
-            }
-        });
-        return row;
     }
 
     private void attemptLogin() {
